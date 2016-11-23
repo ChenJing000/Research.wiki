@@ -41,3 +41,19 @@
 适合统计运算，几十兆安装包，免费使用 https://cran.r-project.org/mirrors.html
 
      MXNet例子代码包中有使用，待深入理解。
+
+已完成工作：
+1. 移动端已经试验了一个iOS的人脸识别引擎：https://github.com/fuzheng0301/FaceRecognition
+
+2. 还有如：中科院山世光老师开源的Seetaface人脸识别引擎
+
+3. 了解到前端识别可选较多，如果要进行匹配，通常的做法都是将获得的特征向量扔进cnn中，后端的学习需要更多样本。有一些可用的数据库据说可用，待试验。https://github.com/betars/Face-Resources
+
+下一步方向：
+
+1. 顺着MXNet方向下去（有图像聚类分析），先要掌握R语言，做一点实验脚本
+
+2. 顺着CNTK方向下去（有图像聚类分析）：https://github.com/Microsoft/CNTK/tree/master/Examples
+
+3. 风控后台，如果考虑自己做，朋友建议研究GBDT(Gradient Boosting Decision Tree) 方向
+

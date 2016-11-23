@@ -15,6 +15,13 @@
 
   移动端可以加入一些带识别功能的算法，减少用户的输入过程，另外也可以学习支付宝类的面部识别对安全有一定辅助作用，纯识别代码可以放在前端，匹配算法需要后台加入机器学习模块
 
+  也有一些商用的后台可以直接付费使用,如：
+
+  Face++:  http://www.faceplusplus.com.cn/api-overview/
+
+  Sky biometry: https://skybiometry.com/demo/face-grouping/
+
+  优点是方便使用，存在风险同上。
 
 
 # 目前几大机器学习主流框架：

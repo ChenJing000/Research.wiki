@@ -68,9 +68,9 @@ MXNet支持，例子代码包中有使用，待深入理解。
 
 ## 截止目前已完成工作：
 
-1.了解了一个LBP算法：http://www.cnblogs.com/yingying0907/archive/2012/11/18/2773920.html
+1.LBP算法原理：http://www.cnblogs.com/yingying0907/archive/2012/11/18/2773920.html
 
-调研并试验了一个iOS的人脸识别引擎：https://github.com/fuzheng0301/FaceRecognition
+安装并试验了一个iOS的人脸识别引擎：https://github.com/fuzheng0301/FaceRecognition
 
 还有如：中科院山世光老师开源的Seetaface人脸识别引擎
 

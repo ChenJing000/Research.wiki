@@ -90,7 +90,7 @@ LBP算法的Matlab代码：http://blog.csdn.net/kuaitoukid/article/details/86432
 
 安装并试验了一个iOS的人脸识别引擎：https://github.com/fuzheng0301/FaceRecognition
 
-另外还有如：
+另外还有如下引擎可以试验：
 
 中科院山世光老师开源的Seetaface人脸识别引擎
 

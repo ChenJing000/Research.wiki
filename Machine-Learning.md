@@ -1,6 +1,6 @@
 笔记
 
-# 目前有几大主流框架：
+# 目前几大主流框架：
 
 符号计算构架：CNTK，MXNET，TensorFlow，Theano，
 

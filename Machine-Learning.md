@@ -44,13 +44,13 @@
 
 ## 截止目前已完成工作：
 
-1. 了解了一个LBP算法：http://www.cnblogs.com/yingying0907/archive/2012/11/18/2773920.html
+1.了解了一个LBP算法：http://www.cnblogs.com/yingying0907/archive/2012/11/18/2773920.html
 
 调研并试验了一个iOS的人脸识别引擎：https://github.com/fuzheng0301/FaceRecognition
 
-2. 还有如：中科院山世光老师开源的Seetaface人脸识别引擎
+还有如：中科院山世光老师开源的Seetaface人脸识别引擎
 
-3. 了解到前端识别可选较多，如果要进行匹配，通常的做法都是将获得的特征向量扔进cnn中，后端的学习需要更多样本。有一些可用的数据库据说可用，待试验。https://github.com/betars/Face-Resources
+2.了解到前端识别可选较多，如果要进行匹配，通常的做法都是将获得的特征向量扔进cnn中，后端的学习需要更多样本。有一些可用的数据库据说可用，待试验。https://github.com/betars/Face-Resources
 
 ## 下一步方向：
 

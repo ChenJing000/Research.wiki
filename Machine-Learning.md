@@ -1,8 +1,10 @@
 笔记
 
 # 目前有几大主流框架：
-   符号计算构架：CNTK，MXNET，TensorFlow，Theano，
-   非符号（命令式）神经网络构架：torch，caffe 
+
+符号计算构架：CNTK，MXNET，TensorFlow，Theano，
+
+非符号（命令式）神经网络构架：torch，caffe 
 
 ## 优缺点
 
@@ -24,4 +26,10 @@
 
 
 # 基础语言和工程计算包：
-Matlab, scilab，R (https://cran.r-project.org/mirrors.html)
+
+Matlab：多年前用过，最初擅长矩阵运算，安装包近10G，收费
+
+scilab：
+
+R语言：适合统计运算，几十兆安装包，免费使用(https://cran.r-project.org/mirrors.html)。MXNet例子代码包有引用，待深入理解
+

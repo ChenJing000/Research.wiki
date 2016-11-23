@@ -74,13 +74,13 @@ LBP算法的Matlab代码：http://blog.csdn.net/kuaitoukid/article/details/86432
 
 安装并试验了一个iOS的人脸识别引擎：https://github.com/fuzheng0301/FaceRecognition
 
-还有如：
+另外还有如：
 
 中科院山世光老师开源的Seetaface人脸识别引擎
 
 使用webface人脸数据集以及DeepID网络，通过Caffe训练出模型参数，得到LFW二分类的人脸识别: https://github.com/hqli/face_recognition 
 
-2.了解到前端识别可选较多，如果要进行匹配，通常的做法都是将获得的特征向量扔进cnn中，后端的学习需要更多样本。有一些可用的数据库据说可用，待试验。https://github.com/betars/Face-Resources
+2.了解到移动端识别引擎可选较多，获取不是问题，接下来要进行下一步匹配，通常的做法都是将获得的特征向量扔进cnn中，因此学习需要更多样本。有一些可用的数据库据说可用，待试验。https://github.com/betars/Face-Resources
 
 ## 下一步方向：
 

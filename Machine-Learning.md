@@ -27,11 +27,11 @@
 
 # 基础语言和工程计算包：
 
-Matlab：多年前用过，最初擅长矩阵运算，安装包近10G，收费
+## Matlab：多年前用过，最初擅长矩阵运算，安装包近10G，收费
 
-scilab：
+## scilab：
 
-R语言：适合统计运算，几十兆安装包，免费使用 https://cran.r-project.org/mirrors.html
+## R语言：适合统计运算，几十兆安装包，免费使用 https://cran.r-project.org/mirrors.html
 
-MXNet例子代码包有引用，待深入理解
+     MXNet例子代码包中有使用，待深入理解。
 

@@ -48,7 +48,7 @@ pip3 install scapy-python3
 
 ### 参考文献和链接
 
- 1) Scapy官方文档：http://scapy.readthedocs.io/en/latest/installation.html
+ 1)Scapy官方文档：http://scapy.readthedocs.io/en/latest/installation.html
 
  2)stackoverflow：https://stackoverflow.com/questions/32138575/scapy-installation-fails-due-to-invalid-token
 

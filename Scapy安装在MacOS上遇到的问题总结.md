@@ -1,4 +1,4 @@
-#### 1.系统权限问题
+### 1.系统权限问题
 
 首先，如果遇到sudo无法解决的权限问题，是因为新版的MacOS对系统保护进行了加强，可以采用如下手段进行短暂调整：
 
@@ -9,13 +9,13 @@
 
 
 
-#### 2.python版本问题
+### 2.python版本问题
 
 最好使用pyenv来管理，最新的需要Pyx库0.14.1，这个需要python3以上
 
 
 
-#### 3.python镜像国内被部分屏蔽导致的安装失败
+### 3.python镜像国内被部分屏蔽导致的安装失败
 
 在安装时指定国内**pypi**镜像
 
@@ -30,7 +30,7 @@
 
 
 
-#### 4.遇到os.chmod错误
+### 4.遇到os.chmod错误
 
 ```
 os.chmod(fname,0755)
@@ -46,7 +46,7 @@ pip3 install scapy-python3
 
 
 
-#### 参考文献和链接
+### 参考文献和链接
 
  1) Scapy官方文档：http://scapy.readthedocs.io/en/latest/installation.html
 
